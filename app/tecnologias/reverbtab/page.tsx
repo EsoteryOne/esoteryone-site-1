@@ -84,15 +84,15 @@ export default function ReverbTabPage() {
             </h1>
 
             <p className="mt-6 max-w-2xl text-lg leading-8 text-cyan-50/75 md:text-xl">
-              O ReverbTab é a tecnologi de irradiação energética da
+              O ReverbTab é a tecnologia de irradiação energética da
               EsoteryOne, Primeira Tela Radiônica capaz de emitir
               ondas de formas materializadoras e desmaterializadoras.
             </p>
 
             <p className="mt-6 max-w-2xl text-base leading-7 text-cyan-300/80 md:text-lg">
-              Pensado para atuar nos campos amoroso e material, o sistema emite
-              a frequência necessária para limpeza e materialização de todos os
-              campos.
+              Chega de perder tempo com centenas de gráficos de papel, lona
+              ou plástico. Agora a tecnologia te ajuda a trabalhar de onde
+              você estiver e em qualquer espaço.
             </p>
 
             <div className="mt-10 flex flex-col gap-4 sm:flex-row">
@@ -155,13 +155,16 @@ export default function ReverbTabPage() {
             </p>
 
             <h2 className="mt-4 text-3xl font-semibold md:text-5xl">
-              Uma ferramenta pensada para elevar o terapeuta
+              Um novo jeito de trabalhar com a Radiestesia
             </h2>
 
             <p className="mt-5 text-lg leading-8 text-cyan-50/72">
-              Diferente dos gráficos estáticos, essa tecnologia une ondas de formas
-              em movimento, frequências sonoras, cromoterapia e visualização
-              materializadora. Tudo em um único lugar.
+              O ReverbTab oferece três formatos de atendimento: irradiação do
+              campo amoroso, voltada aos relacionamentos; irradiação do campo
+              material, direcionada à prosperidade e à realização de objetivos;
+              e uma biblioteca de gráficos radiônicos para atendimentos
+              personalizados, com reverberações diárias automáticas e controle
+              dos dias e do tempo de ativação.
             </p>
           </div>
         </div>

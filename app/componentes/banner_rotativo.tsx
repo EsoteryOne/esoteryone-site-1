@@ -36,12 +36,12 @@ const banners: BannerItem[] = [
   },
   {
     id: 3,
-    titulo: "Tenha sua própria Mesa Radiônica",
+    titulo: "O mapeamento completo dos campos da Apometria chegou",
     descricao:
-      "Até quando você vai ficar na sombra de outro terapêuta? Está na hora de se destacar no mercado e de lançar a sua marca.",
-    botao: "Quero ter a minha mesa",
-    link: "/solucoes/mesas-radionicas",
-    imagem: "/imagens/banner-solucao-inicial.webp",
+      "Agora ficou mais fácil e intuitivo mapear os campos energéticos em seus atendimentos apométricos. Realize leituras detalhadas, gere relatórios personalizados e ofereça uma experiência muito mais profissional aos seus consulentes.",
+    botao: "Conheça o Apometrus Revelium",
+    link: "/tecnologias/apometrus-revelium",
+    imagem: "/imagens/banner-apometrus.webp",
     alinhamentoTexto: "left",
   },
 ];
@@ -111,7 +111,7 @@ export default function BannerRotativo() {
                   Tecnologia espiritual de alto nível
                 </p>
 
-                <h1 className="text-5xl font-semibold leading-[1.02] text-cyan-50 sm:text-6xl lg:text-7xl">
+                <h1 className={bannerAtual.id === 3 ? "text-3xl font-semibold leading-[1.08] text-cyan-50 sm:text-4xl lg:text-5xl" : "text-5xl font-semibold leading-[1.02] text-cyan-50 sm:text-6xl lg:text-7xl"}>
                   {bannerAtual.titulo}
                 </h1>
 
